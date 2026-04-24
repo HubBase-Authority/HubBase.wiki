@@ -2,7 +2,7 @@
 
 # a0 - below the `def`:
 
-## a0.1 - addition programm 
+## a0.1.x - addition programm 
    
 ## - Undocumented releases -
 
@@ -10,5 +10,21 @@
 
 ## - Undocumented releases -
 
-# ...
+# a2 - 15.03.2026:
+
+## a2.7:
+
+### a2.7.19 - The first numbered release!
+
+# a3 - The name HubBase:
+
+## - Undocumented releases -
+
+# a4 - 16.03.2026
+
+# a5 - 18.03.2026
+
+# a6 - 20.03.2026
+
+# a7 - PreDrop(24.03.2026)
 
