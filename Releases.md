@@ -20,12 +20,20 @@
 
 ## - Undocumented releases -
 
-# a4 - 16.03.2026
+# a4 - 16.03.2026:
 
-# a5 - 18.03.2026
+## - Undocumented releases -
 
-# a6 - 20.03.2026
+# a5 - 18.03.2026:
 
-# a7 - PreDrop(24.03.2026)
+## - Undocumented releases -
+
+# a6 - 20.03.2026:
+
+## - Undocumented releases -
+
+# a7 - PreDrop(24.03.2026):
+
+## - Undocumented releases -
 
 # a8 - Initial public release -https://github.com/Voice659/HubBasePC_--_Github/wiki/a8.x
