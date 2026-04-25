@@ -45,3 +45,5 @@
 # a9 - The turtle update -https://github.com/Voice659/HubBasePC_--_Github/wiki/a9.x
 
 # a10 - The tkinter update -https://github.com/Voice659/HubBasePC_--_Github/wiki/a10.x
+
+# Security updates - https://github.com/HubBase-Authority/HubBasePC_--_Github/wiki/Security-updates
