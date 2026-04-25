@@ -1,14 +1,14 @@
-# Releases - https://github.com/Voice659/HubBasePC_--_Github/wiki/Releases
+# Releases - https://github.com/HubBase-Authority/HubBasePC_--_Github/wiki/Releases
 
-## a8.x - https://github.com/Voice659/HubBasePC_--_Github/wiki/a8.x
+## a8.x - https://github.com/HubBase-Authority/HubBasePC_--_Github/wiki/a8.x
 
-## a9.x - https://github.com/Voice659/HubBasePC_--_Github/wiki/a9.x
+## a9.x - https://github.com/HubBase-Authority/HubBasePC_--_Github/wiki/a9.x
 
-## a10.x - https://github.com/Voice659/HubBasePC_--_Github/wiki/a10.x
+## a10.x - https://github.com/HubBase-Authority/HubBasePC_--_Github/wiki/a10.x
 
 ## Security updates - https://github.com/HubBase-Authority/HubBasePC_--_Github/wiki/Security-updates
 
-# Roadmap - https://github.com/Voice659/HubBasePC_--_Github/wiki/Roadmap
+# Roadmap - https://github.com/HubBase-Authority/HubBasePC_--_Github/wiki/Roadmap
 
-# Home - https://github.com/Voice659/HubBasePC_--_Github/wiki/Home
+# Home - https://github.com/HubBase-Authority/HubBasePC_--_Github/wiki/Home
 
