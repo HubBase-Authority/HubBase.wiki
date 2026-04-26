@@ -1,7 +1,7 @@
 ## Security Update №1(a9.1.2):
 * New MD`s
 * Issue Templates
-* A new lisence
+* A new license
 
 ## Security update №2(a9.1.2):
 **Full Changelog**: 
@@ -14,3 +14,15 @@
 
 **Security update №2 (default in >a9.1.2)**:
 - "Security plus"
+
+## Security update №3(a9.1.2):
+**Full Changelog**: 
+
+> original - https://github.com/Voice659/HubBasePC_--_Github/compare/V_a9.1.2...V_a9.1.2.post3
+
+> Previous regular update - https://github.com/Voice659/HubBasePC_--_Github/compare/V_a9.1.1...V_a9.1.2.post3
+
+> Previous security update - https://github.com/Voice659/HubBasePC_--_Github/compare/V_a9.1.2.post2...V_a9.1.2.post3
+
+**Security update №3 (default in >=a10.0.0)**:
+- "Security plus plus"
