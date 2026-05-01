@@ -6,7 +6,7 @@
 
 ## a10.x - https://github.com/HubBase-Authority/HubBasePC_--_Github/wiki/a10.x
 
-## 0.0.1.x - https://github.com/HubBase-Authority/HubBasePC_--_Github/wiki/0.0.1.x
+## 0.0.1.x - https://github.com/HubBase-Authority/HubBasePC_--_Github/wiki/v0.0.1.x
 
 ## Security updates - https://github.com/HubBase-Authority/HubBasePC_--_Github/wiki/Security-updates
 
