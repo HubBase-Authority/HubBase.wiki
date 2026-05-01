@@ -38,3 +38,27 @@
 
 **Security update №4 (default in >a10.0.0)**:
 - "Less clutter"
+
+## Security update №5(a10.0.0):
+**Full Changelog**: 
+
+> original - https://github.com/HubBase-Authority/HubBasePC_--_Github/compare/V_a10.0.0...V_a10.0.0.post2
+
+> Previous regular update - https://github.com/HubBase-Authority/HubBasePC_--_Github/compare/V_a9.1.2...V_a10.0.0.post2
+
+> Previous security update - https://github.com/HubBase-Authority/HubBasePC_--_Github/compare/V_a10.0.0.post1...V_a10.0.0.post2
+
+**Security update №5 (default in >a10.0.2)**:
+- "Security plus plus plus"
+
+## Security update №5(a10.0.2):
+**Full Changelog**: 
+
+> original - https://github.com/HubBase-Authority/HubBasePC_--_Github/compare/V_a10.0.2...V_a10.0.2.post1
+
+> Previous regular update - https://github.com/HubBase-Authority/HubBasePC_--_Github/compare/V_a10.0.1...V_a10.0.2.post1
+
+> Previous security update - https://github.com/HubBase-Authority/HubBasePC_--_Github/compare/V_a10.0.2...V_a10.0.2.post1
+
+**Security update №5 (default in >a10.0.2)**:
+- "Security plus plus plus"
