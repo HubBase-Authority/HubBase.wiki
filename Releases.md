@@ -1,7 +1,7 @@
 ## This is a list of all documented releases of HubBase:
 | Main Release Number(s) | Link to detailed list | Release Date |
 | --- | --- | --- |
-| a0-a7 | [Older Releases](a0-a7.x) page | Not released |
+| a0-a7 | [Older Releases](a0‐a7.x) page | Not released |
 | a8 | [Alpha 8.x](a8.x) page | 10.04.2026 |
 | a9 | [Alpha 9.x](a9.x) page | 15.04.2026 |
 | a10 | [Alpha 10.x](a10.x) page | 27.04.2026 |
