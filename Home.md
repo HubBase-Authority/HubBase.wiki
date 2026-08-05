@@ -1,3 +1,3 @@
-Welcome to the HubBasePC_--_Github wiki v2.6!
+# Welcome to the HubBase wiki v2.6!
 
 
