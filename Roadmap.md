@@ -1,3 +1,14 @@
-# b1 = 0.0.1 - "Minesweeper"
-# b2 = 0.0.2 - Tennis
-## ???
+## Current ideas:
+| Idea | Status |
+| --- | --- |
+| Rewriting HubBase | _Planned for version 0.0.3_ |
+| Better Docs + Wiki | _In development for version 0.0.2.0.10_ |
+| Adding P21-23 | _In development for version 0.0.3/0.0.2.1_ |
+
+## Versions:
+| Version | Expected release date | Status | Improvements |
+| --- | --- | --- | --- |
+| 0.0.2.0.05 | 12.06.2026 | Released | Optimised `code()` with `ProgramCycle()` |
+| 0.0.2.0.10 | 28.08.2026 | Done | Better docs + importability |
+| 0.0.2.1.00 | 28.08.2026 | In development | Program 21 - TicTacToe |
+| 0.0.3.0.00 | 31.08.2026 | Planned | Rewritten code + Programs 22 and 23 - Whatishere Main and Whatishere Editor |
