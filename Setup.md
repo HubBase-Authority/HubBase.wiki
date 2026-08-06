@@ -3,4 +3,4 @@
 2. Go to [Latest Release](https://github.com/HubBase-Authority/HubBase/releases) and download the .zip or if it exists an .exe
 3. **You have successfully installed HubBase!**
 ## Extras:
-- Get [**HubBaseUtility**](https://github.com/HubBase-Authority/HubBaseUtility/wiki/Setup) and [**HubBasePE**](https://github.com/HubBase-Authority/HubBasePE/wiki/Setup). These will automatically insert into HubBase.
+- Get [**HubBaseUtility**](https://github.com/HubBase-Authority/HubBaseUtility/wiki/Setup) and/or [**HubBasePE**](https://github.com/HubBase-Authority/HubBasePE/wiki/Setup). These will automatically insert into HubBase.
