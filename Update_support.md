@@ -7,6 +7,6 @@
 | 0.0.1.0.x | None |
 | 0.0.1.1.x | None |
 | 0.0.1.2.x | None |
-| 0.0.2.0.x | Stable |
-| 0.0.2.1.x | Pre-alpha |
+| 0.0.2.0.x | None |
+| 0.0.2.1.x | Beta (LTS) |
 | 0.0.3.0.x | Pre-alpha |
