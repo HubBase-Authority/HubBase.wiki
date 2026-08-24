@@ -8,7 +8,7 @@
 | Version | Expected release date | Status | Improvements |
 | --- | --- | --- | --- |
 | 0.0.2.0.11 | 24.08.2026 | Released | HubBaseUtility usage |
-| 0.0.2.1.00 | 29.08.2026 | In development | Program 21 - TicTacToe |
+| 0.0.2.1.00 | 24.08.2026 | Done | Program 21 - TicTacToe |
 | 0.0.3.0.00a1 | 26.08.2026 | Done | Fully rewritten code and infrastructure _(in alpha)_ |
 | 0.0.3.0.00b1 | 28.08.2026 | In development | Fixes + Adding login system |
 | 0.0.3.0.00rc1 | 05.09.2026 | Planned | Program 22 - Whatishere Main |
