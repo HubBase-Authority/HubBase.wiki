@@ -32,3 +32,4 @@
 | 18 | Drawing |
 | 19 | Minesweeper |
 | 20 | Tennis |
+| 21 | TicTacToe |
