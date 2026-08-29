@@ -4,4 +4,4 @@
 | [**Python**](https://www.python.org/downloads/) | => 3.6 |
 | [pip](https://pypi.org/project/pip/) | => 26.1.0 |
 | [HubBasePE](https://pypi.org/project/HubBasePE) | ~= 0.0.2.1 |
-| [HubBaseUtility](https://pypi.org/project/HubBaseUtility) | ~> 0.0.0.0.4 |
+| [HubBaseUtility](https://pypi.org/project/HubBaseUtility) | ~= 0.0.0.0.4 |
