@@ -7,7 +7,6 @@
 | Version | Expected release date | Status | Improvements |
 | --- | --- | --- | --- |
 | 0.0.2.1.00 | 24.08.2026 | Released | Program 21 - TicTacToe |
-| 0.0.3.0.00a2 | 26.08.2026 | Released | Porting P2-21 |
-| 0.0.3.0.00b1 | 29.08.2026 | In development | Fixes + Adding login system |
+| 0.0.3.0.00b1 | 29.08.2026 | Released | Fixes + Adding login system |
 | 0.0.3.0.00rc1 | 05.09.2026 | Planned | Program 22 - Whatishere Main |
 | 0.0.3.0.00 | 10.09.2026 | Planned | Program 23 - Whatishere Editor |
