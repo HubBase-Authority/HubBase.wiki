@@ -33,3 +33,7 @@
 | 19 | Minesweeper |
 | 20 | Tennis |
 | 21 | TicTacToe |
+| 22* | Whatishere Main |
+| 23* | Whatishere Editor |
+
+### * - The program is not publicly available.
