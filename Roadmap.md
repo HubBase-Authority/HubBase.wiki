@@ -1,7 +1,7 @@
 ## Current ideas:
 | Idea | Status |
 | --- | --- |
-| Updating docs in Docs/ | _In development for version 0.0.3.0.00b2_ |
+| Updating docs in Docs/ | _In development for version 0.0.3.0.00b2/0.0.2.1.01_ |
 | Adding P22 and P23 | _In development for version 0.0.3.0.00[rc1/final]_ |
 
 ## Versions:
