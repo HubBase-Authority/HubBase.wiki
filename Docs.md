@@ -9,7 +9,7 @@
 
 #### To see older releases go to [Releases](Releases) page
 
-### Programs (as of 05.08.2026):
+### Programs (as of 12.09.2026):
 | Program id | What it does |
 | --- | --- |
 | 1 | Prints "Hello world" |
