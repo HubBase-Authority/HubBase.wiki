@@ -9,7 +9,7 @@
 
 #### To see older releases go to [Releases](Releases) page
 
-### Programs (as of 12.09.2026):
+### Programs (as of 26.09.2026):
 | Program id | What it does |
 | --- | --- |
 | 1 | Prints "Hello world" |
@@ -33,7 +33,7 @@
 | 19 | Minesweeper |
 | 20 | Tennis |
 | 21 | TicTacToe |
-| 22* | Whatishere Main |
+| 22 | Whatishere Main |
 | 23* | Whatishere Editor |
 
 ### * - The program is not publicly available.
