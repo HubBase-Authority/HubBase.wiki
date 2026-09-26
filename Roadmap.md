@@ -1,7 +1,7 @@
 ## Current ideas:
 | Idea | Status |
 | --- | --- |
-| Adding P22 and P23 | _In development for version 0.0.3.0.00[b3/rc1/final]_ |
+| Adding P22 and P23 | _In development for version 0.0.3.0.00[rc1/final]_ |
 
 ## Versions:
 | Version | Expected release date | Status | Improvements |
