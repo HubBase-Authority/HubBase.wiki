@@ -9,4 +9,7 @@
 | 0.0.2 (LTS) | [Version 0.0.2.x](0.0.2.x) page | 29.05.2026 |
 | **0.0.3** | [Version 0.0.3.x](0.0.3.x) page | 26.08.2026 |
 
+> [!TIP]
+> Decoding: **ax.y.z** = **0.0.0.x.yz**
+
 ### To see the supported releases go to [**Supported updates**](Update_support) page
