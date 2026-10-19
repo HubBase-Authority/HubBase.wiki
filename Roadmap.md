@@ -1,10 +1,12 @@
 ## Current ideas:
 | Idea | Status |
 | --- | --- |
-| Adding P22 and P23 | _In development for version 0.0.3.0.00[rc1/final]_ |
+| Adding P23 | _In development for version 0.0.3.0.00_ |
+| Adding a CLI and API | _In development for version 0.0.3.0.00rc2_ |
 
 ## Versions:
 | Version | Expected release date | Status | Improvements |
 | --- | --- | --- | --- |
 | 0.0.3.0.00rc1 | 26.09.2026 | Released | Program 22 - Whatishere Main |
-| 0.0.3.0.00 | 30.10.2026 | Planned | Program 23 - Whatishere Editor |
+| 0.0.3.0.00rc1 | 25.10.2026 | In development | CLI and API |
+| 0.0.3.0.00 | ~30.10.2026 | In development | Program 23 - Whatishere Editor |
