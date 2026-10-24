@@ -4,12 +4,12 @@
 | **HubBase** | _The Main launcher._ |
 | HubBasePE | 5 additional programms. |
 | HubBaseJE | The JavaScript port of HubBase |
-| HubBaseUnified | The Unified launcher |
+| HubBaseUnified | The Unified launcher (archived) |
 | HubBaseUtility | The Utility programs |
 
 #### To see older releases go to [Releases](Releases) page
 
-### Programs (as of 26.09.2026):
+### Programs (as of 24.10.2026):
 | Program id | What it does |
 | --- | --- |
 | 1 | Prints "Hello world" |
