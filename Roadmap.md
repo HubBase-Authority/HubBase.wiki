@@ -7,4 +7,4 @@
 | Version | Expected release date | Status | Improvements |
 | --- | --- | --- | --- |
 | 0.0.3.0.00rc2 | 28.10.2026 | Released | CLI and API |
-| 0.0.3.0.00 | ~30.11.2026 | In development | Program 23 - Whatishere Editor |
+| 0.0.3.0.00 | None | In development | Program 23 - Whatishere Editor |
